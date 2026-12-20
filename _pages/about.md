@@ -7,8 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-About
-======
+%About
+%======
 I am an Assistant Professor in Geophysics in the Department of Earth Sciences at Durham University, UK. I hold a Ph.D. from The Australian National University (ANU), awarded in 2023, where I subsequently worked as a Postdoctoral Research Fellow. In 2024, I also worked as a Visiting Research Fellow at the Earthquake Research Institute (ERI), University of Tokyo, Japan. Before moving to Australia, I completed an MPhil in Geophysics from the University of Science and Technology of China (USTC) and a BSc in Geophysics from Jilin University, both in China.
 
 Research Interests
