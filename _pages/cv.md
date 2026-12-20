@@ -12,7 +12,7 @@ redirect_from:
 Education
 ======
 * Ph.D. 2023, Australia National University (ANU), Australia
-  * Thesis: Understanding the Banda Arc-Continent Collision through 3-D Seismic Imaging   <ul>{http://hdl.handle.net/1885/282604}
+  * Thesis: Understanding the Banda Arc-Continent Collision through 3-D Seismic Imaging<ul>{http://hdl.handle.net/1885/282604}
 * M.S. 2017, University of Sciences and Technology of China (USTC), China
   * Thesis: Receiver Function Imaging and Joint Inversion Method: Theory and Application (in Chinese with English abstract)  
 * B.S. 2014, Jilin University, China
@@ -20,8 +20,8 @@ Education
 Appointment
 ======
 * 2027 - present: Assistant Professor, Department of Earth Sciences, Durham University, UK
-* 2022 - 2026: Postdoctoral Research Fellow, Research School of Earth Sciences (RSES), Australian National University, Australia
-* May - Aug 2024: Visiting Research Fellow, Earthquake Research Institute, University of Tokyo, Japan
+* 2022 - 2026: Postdoctoral Research Fellow, Research School of Earth Sciences (RSES), Australian National University (ANU), Australia
+* May - Aug 2024: Visiting Research Fellow, Earthquake Research Institute (ERI), University of Tokyo, Japan
   
 Invited talks & keynote speaker for conferences
 ======
@@ -36,7 +36,7 @@ Invited talks & keynote speaker for conferences
 
 Invited school seminars
 ======
-* 2025: Strasbourg Earth & Environment Institute | ITES, University of Strasbourg, Strasbourg, France (travel funded)
+* 2025: Strasbourg Earth & Environment Institute, ITES, University of Strasbourg, Strasbourg, France (travel funded)
 * 2024: Earthquake Research Institute, University of Tokyo, Tokyo, Japan
 * 2024: Earth-Life Science Institute (ELSI) based at the Tokyo Institute of Technology, Tokyo, Japan
 * 2024: Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou, China (travel funded)
@@ -76,6 +76,6 @@ Professional Service and leadership
   * 12/2022: Co-convener and chair of the session: Unusual Subduction Zone, AGU Fall Meeting, Chicago, U.S.
   * 2022 - 2023: Convener and chair of the Geophysics Seminars (weekly) at the Research School of Earth Sciences, Australian National University, Canberra, ACT Australia.
 * Reviewer responsibilities
-  * 2018-present: Reviewer for <Geophysics Research Letter>, <Tectonics>, <Geology>, <Geophysics Journal International>, <Journal of Geophysical Research: Solid Earth>, <Earth and Planetary Science Letters>, <Precambrian Research>, <Physics of the Earth and Planetary Interiors> and <Journal of Volcanology and Geothermal Research> journals
+  * 2018 - present: Reviewer for Geophysics Research Letter, Tectonics, Geology, Geophysics Journal International, Journal of Geophysical Research: Solid Earth, Earth and Planetary Science Letters, Precambrian Research, Physics of the Earth and Planetary Interiors and Journal of Volcanology and Geothermal Research journals
   * 2026: External examiner, master's research thesis, Victoria University of Wellington, New Zealand
   * 2022: Outstanding Student Poster Award (OSPA) judge for the AGU Fall Meeting 
