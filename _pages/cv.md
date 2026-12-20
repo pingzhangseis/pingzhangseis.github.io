@@ -11,26 +11,15 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D 2023, Australia National University (ANU), Australia
+* M.S. 2017, University of Sciences and Technology of China (USTC), China
+* B.S. 2014, Jilin University, China
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* 2027 - present: Assistant Professor, Department of Earth Sciences, Durham University, UK
+* 2022 - 2026: Postdoctoral Research Fellow, Research School of Earth Sciences (RSES), Australian National University, Australia
+* May - Aug 2024: Visiting Research Fellow, Earthquake Research Institute, University of Tokyo, Japan
   
 Skills
 ======
