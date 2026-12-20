@@ -12,7 +12,7 @@ redirect_from:
 Education
 ======
 * Ph.D. 2023, Australia National University (ANU), Australia
-  * Thesis: Understanding the Banda Arc-Continent Collision through 3-D Seismic Imaging   <ul>{(http://hdl.handle.net/1885/282604)}
+  * Thesis: Understanding the Banda Arc-Continent Collision through 3-D Seismic Imaging   <ul>{http://hdl.handle.net/1885/282604}
 * M.S. 2017, University of Sciences and Technology of China (USTC), China
   * Thesis: Receiver Function Imaging and Joint Inversion Method: Theory and Application (in Chinese with English abstract)  
 * B.S. 2014, Jilin University, China
@@ -34,24 +34,48 @@ Invited talks & keynote speaker for conferences
 * 02/2021: Australian Earth Sciences Convention, Australia.
   * Title: Seismic Imaging of the Subducted Australian Continental Margin beneath Timor and Banda Arc Collision Zone. Keynote speaker.
 
-Invited School Seminars
+Invited school seminars
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
+* 2025: Strasbourg Earth & Environment Institute | ITES, University of Strasbourg, Strasbourg, France (travel funded)
+* 2024: Earthquake Research Institute, University of Tokyo, Tokyo, Japan
+* 2024: Earth-Life Science Institute (ELSI) based at the Tokyo Institute of Technology, Tokyo, Japan
+* 2024: Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou, China (travel funded)
+* 2024: The Second Institute of Oceanography, Ministry of Resources of China, Hangzhou, China (travel funded)
+* 2024: University of Sciences and Technology of China, Hefei, China (travel funded)
+* 2024: Institute of Geology and Geophysics, Chinese Academy of Sciences, Beijing, China (travel funded)
+* 2023: College of Geo-exploration Science and Technology, Jilin University, Changchun, China (travel funded)
+* 2022: Research School of Earth Sciences, Australian National University, Australia
+
+Research visits
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
+* 05/2024 - 08/2024: Earthquake Research Institute, University of Tokyo, Tokyo, Japan
+* 01/2021 - 06/2021: Sun Yat-sen University, Zhuhai, China
+* 08/2020 - 12/2020: University of Science and Technology of China, Hefei, China
+* 07/2019 & 12/2019 & 12/2022: California Institute of Technology (Caltech), Pasadena, U.S.
+* 12/2018 & 12/2019: Massachusetts Institute of Technology (MIT), Boston, U.S.
+* 11/2018: University of Texas at Austin, Austin, U.S.
+* 03/2016 - 07/2016: Institute of Geology and Geophysics, Chinese Academy of Science, Beijing, China
+* 09/2013: Kangwon National University, Gangwon, South Korea
   
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+* Lecturer and Convenor for Maths in Geosciences 1/2 at Wuhan University Durham University Joint Institute, 1st year undergraduate level (Spring Semester, 2027)
+* Lecturer for EMSC2022 Introduction to Global Geophysics at ANU (2nd year undergraduate level) (S1 2023) (S1 2025)
+* Supervisor for EMSC8030 Earth Science Research Project (graduate level) at ANU (2023)
+* Guest Lecturer for EMSC3002 Structure and Tectonic Evolution of the Australian Plate at ANU (3rd year undergraduate level) (S2 2025)
+* Guest Lecturer for EMSC6030 Structural Geology and Tectonics at ANU(3rd year undergraduate level) (S2 2023)
   
-Service and leadership
+Professional Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* Organization of workshops/symposia/seminars
+  * 2025-2026: Local organising committee for the 19th Symposium of Study of the Earth's Deep Interior (SEDI) 2026, Townsville, QLD, Australia.
+  * 07/2026: Chair & Convenor for Upper Mantle session at SEDI, Townsville, Australia.
+  * 07/2023: Chair of the session: Cratons and craton margins: structure, composition, and tectonic history for the 6th International Archean Symposium (6IAS), Perth, WA, Australia.
+  * 06/2023: Convener and chair of session: The Composition and Dynamics of the Australian Upper Mantle session at the 2023 Australian Earth Sciences Convention (AESC), Perth, WA, Australia.
+  * 05/2023: Session Convener for Brian Kennett's Symposium, Australian Academy of Science, Canberra, ACT, Australia.
+  * 12/2022: Co-convener and chair of the session: Unusual Subduction Zone, AGU Fall Meeting, Chicago, U.S.
+  * 2022 - 2023: Convener and chair of the Geophysics Seminars (weekly) at the Research School of Earth Sciences, Australian National University, Canberra, ACT Australia.
+* Reviewer responsibilities
+  * 2018-present: Reviewer for <Geophysics Research Letter>, <Tectonics>, <Geology>, <Geophysics Journal International>, <Journal of Geophysical Research: Solid Earth>, <Earth and Planetary Science Letters>, <Precambrian Research>, <Physics of the Earth and Planetary Interiors> and <Journal of Volcanology and Geothermal Research> journals
+  * 2026: External examiner, master's research thesis, Victoria University of Wellington, New Zealand
+  * 2022: Outstanding Student Poster Award (OSPA) judge for the AGU Fall Meeting 
