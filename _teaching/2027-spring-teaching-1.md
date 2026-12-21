@@ -1,5 +1,5 @@
 ---
-title: "Maths in Geosciences"
+title: "Lecturer and Convenor for Maths in Geosciences"
 collection: teaching
 type: "1st-yr undergraduate course"
 permalink: /teaching/2027-spring-teaching-1
