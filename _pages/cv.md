@@ -89,8 +89,8 @@ Fellowships and Research Grants
 
 Teaching
 ======
-* Lecturer and Convenor for Maths in Geosciences 1/2 at Wuhan University Durham University Joint Institute, 1st year undergraduate level (Spring Semester, 2027)
-* Lecturer for EMSC2022 Introduction to Global Geophysics at ANU (2nd year undergraduate level) (S1 2023) (S1 2025)
-* Supervisor for EMSC8030 Earth Science Research Project (graduate level) at ANU (2023)
-* Guest Lecturer for EMSC3002 Structure and Tectonic Evolution of the Australian Plate at ANU (3rd year undergraduate level) (S2 2025)
-* Guest Lecturer for EMSC6030 Structural Geology and Tectonics at ANU(3rd year undergraduate level) (S2 2023)
+* Lecturer and Convenor for Maths in Geosciences, 1st-yr undergraduate course, Spring Semester in 2027, Wuhan University Durham University Joint Institute, Wuhan, China
+* Lecturer for EMSC2022 Introduction to Global Geophysics, 2nd-yr undergraduate course, Semester 1 in 2023 and 2025, Australian National University, Australia
+* Supervisor for EMSC8030 Earth Science Research Project, Graduate course, Australian National University, Australia
+* Guest Lecturer for EMSC3002 Structure and Tectonic Evolution of the Australian Plate, 3rd-yr undergraduate course, Semester 2 in 2023, Australian National University, Australia
+* Guest Lecturer for EMSC6030 Structural Geology and Tectonics, 3rd-yr undergraduate course, Semester 2 in 2023, Australian National University, Australia
