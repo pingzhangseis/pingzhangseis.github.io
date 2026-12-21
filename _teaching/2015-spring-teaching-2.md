@@ -1,20 +1,9 @@
 ---
-title: "Teaching experience 2"
+title: "Lecturer for EMSC2022 Introduction to Global Geophysics"
 collection: teaching
-type: "Workshop"
+type: "2nd-yr undergraduate course"
 permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
-date: 2015-01-01
-location: "City, Country"
+venue: "Australian National University, Research School of Earth Sciences"
+date: S1 2023 & S1 2025
+location: "Canberra, Australia"
 ---
-
-This is a description of a teaching experience. You can use markdown like any other post.
-
-Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-======
