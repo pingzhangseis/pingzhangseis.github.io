@@ -4,7 +4,7 @@ collection: teaching
 type: "1st-yr undergraduate course"
 permalink: /teaching/2027-spring-teaching-1
 venue: "Durham University, Department of Earth Sciences"
-date: 2027-02
+date: 2027-02-01
 location: "Wuhan, China"
 ---
 
