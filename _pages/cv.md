@@ -57,14 +57,6 @@ Research visits
 * 03/2016 - 07/2016: Institute of Geology and Geophysics, Chinese Academy of Science, Beijing, China
 * 09/2013: Kangwon National University, Gangwon, South Korea
   
-Teaching
-======
-* Lecturer and Convenor for Maths in Geosciences 1/2 at Wuhan University Durham University Joint Institute, 1st year undergraduate level (Spring Semester, 2027)
-* Lecturer for EMSC2022 Introduction to Global Geophysics at ANU (2nd year undergraduate level) (S1 2023) (S1 2025)
-* Supervisor for EMSC8030 Earth Science Research Project (graduate level) at ANU (2023)
-* Guest Lecturer for EMSC3002 Structure and Tectonic Evolution of the Australian Plate at ANU (3rd year undergraduate level) (S2 2025)
-* Guest Lecturer for EMSC6030 Structural Geology and Tectonics at ANU(3rd year undergraduate level) (S2 2023)
-  
 Professional Service and leadership
 ======
 * Organization of workshops/symposia/seminars
@@ -78,4 +70,27 @@ Professional Service and leadership
 * Reviewer responsibilities
   * 2018 - present: Reviewer for Geophysics Research Letter, Tectonics, Geology, Geophysics Journal International, Journal of Geophysical Research: Solid Earth, Earth and Planetary Science Letters, Precambrian Research, Physics of the Earth and Planetary Interiors and Journal of Volcanology and Geothermal Research journals
   * 2026: External examiner, master's research thesis, Victoria University of Wellington, New Zealand
-  * 2022: Outstanding Student Poster Award (OSPA) judge for the AGU Fall Meeting 
+  * 2022: Outstanding Student Poster Award (OSPA) judge for the AGU Fall Meeting
+
+Fellowships and Research Grants
+======
+* 2026-2030: The ANU-GSWA Collaboration Project, Geological Survey of Western Australia (GSWA) – $2.4M AUD
+  * Project title: Investigating seismic anisotropy, seismicity, and structure beneath the WA-Array (Phases 3-5);
+  * Role: Co-Investigator (CoI), in collaboration with Caroline Eakin (PI, ANU), Meghan Miller (CoI, ANU), Robert Pickle (CoI, ANU), Miriam Gauntlett (CoI, ANU), Chengxin Jiang (CoI, ANU)
+* 2024: Visiting Research Fellowship, Earthquake Research Institute (ERI), University of Tokyo, Japan – $10K AUD
+  * Project title: “Seismic insights into arc magmatism across Japan”
+  * Role: Chief Investigator (CI), P.Z. developed and led the proposal, coordinated with the host institution, secured funding equivalent to 3-months’ salary of a full-time Assistant Professor at University of Tokyo to support 3-month research visit and travel costs.
+* 2023 – 2026: The Geological Survey of Western Australia (GSWA) - ANU Research Collaboration project – $666K AUD
+  * Project title: “Investigating seismic anisotropy, seismicity and structure beneath the WA-Array”
+  * Role: Co-Investigator (CoI), in collaboration with Caroline Eakin (PI, ANU), Meghan Miller (CoI, ANU), Robert Pickle (CoI, ANU), Sima Mousavi (CoI, ANU)
+* 2019 – 2022: CSIRO-ANU doctoral research funding from Commonwealth Scientific and Industrial Research Organization (CSIRO) Future Science Platform, Australia – $131K AUD
+  * Project title: “3-D Seismic Imaging in Banda Arc-continent Collision Zone”
+  * Role: P. Zhang proposed and wrote projects, secured funding in collaboration with Prof. Meghan Miller to support a 4-yr doctoral scholarship and research costs (travel + equipment) at ANU from 2018 to 2022.
+
+Teaching
+======
+* Lecturer and Convenor for Maths in Geosciences 1/2 at Wuhan University Durham University Joint Institute, 1st year undergraduate level (Spring Semester, 2027)
+* Lecturer for EMSC2022 Introduction to Global Geophysics at ANU (2nd year undergraduate level) (S1 2023) (S1 2025)
+* Supervisor for EMSC8030 Earth Science Research Project (graduate level) at ANU (2023)
+* Guest Lecturer for EMSC3002 Structure and Tectonic Evolution of the Australian Plate at ANU (3rd year undergraduate level) (S2 2025)
+* Guest Lecturer for EMSC6030 Structural Geology and Tectonics at ANU(3rd year undergraduate level) (S2 2023)
