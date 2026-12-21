@@ -12,7 +12,7 @@ redirect_from:
 Education
 ======
 * Ph.D. 2023, Australia National University (ANU), Australia
-  * Thesis: <a href="{{http://hdl.handle.net/1885/282604}}">Understanding the Banda Arc-Continent Collision through 3-D Seismic Imaging</a>
+  * Thesis: [Understanding the Banda Arc-Continent Collision through 3-D Seismic Imaging](http://hdl.handle.net/1885/282604)
 * M.S. 2017, University of Sciences and Technology of China (USTC), China
   * Thesis: Receiver Function Imaging and Joint Inversion Method: Theory and Application  
 * B.S. 2014, Jilin University, China
