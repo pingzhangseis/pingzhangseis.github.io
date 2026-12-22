@@ -62,6 +62,7 @@ author_profile: true
 * Zhang P., Yao H.J., (2017) Stepwise joint inversion of surface wave dispersion, ZH ratio and receiver function data for 1-D crustal shear wave velocity structure. Earthquake Science, 1-10, doi: https://doi.org/10.1007/s11589-017-0197-0.
 * Feng J.K., Yao H.J., Poli P., Fang L.H., Wu Y., Zhang P., (2017). Depth variations of 410 km and 660 km discontinuities in Eastern North China Craton revealed by ambient noise interferometry. Geophysical Research Letters, 44(16), 8323-8335, doi: https://doi.org/10.1002/2017GL074263.
 
+
 {% if site.publication_category %}
 {% for category in site.publication_category %}
 {% if category[0] == "manuscripts" %}
