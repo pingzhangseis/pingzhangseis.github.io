@@ -107,10 +107,11 @@ Community Services and Outreach
 ========
 * 2024 – 2026: Member of the Outreach Committee at RSES, ANU, Australia
 * 2023 – 2026: Active member of the Earth Career Researcher (ECR) Committee, RSES, ANU, Australia
-* 2018 – present: Active member of the Geophysics Area & RSES, initiated and led on events including 3-min research
-showcase, group lunch, plank competition, orchid walk, ECR award celebration, Canberra, Australia
-* 2022 – present: Early Career Academic Fellows (ECAFs) at University and Graduate House, ANU
+* 2018 – 2026: Active member of the Geophysics Area & RSES, initiated and led on events including 3-min research
+showcase, group lunch, plank competition, orchid walk, ECR award celebration, ANU, Australia
+* 2022 – 2026: Early Career Academic Fellows (ECAFs) at University and Graduate House, ANU
 * 2022: Senior Resident/Residential Mentor at the Student Leadership Team (SLT), Graduate House (on campus residential
 community with 200+ postgraduate residents across 40 nations and ANU’s 7 colleges), ANU, Australia
-* 2022: Member of Graduate Residents Advisory Committee (GRAC), University and Graduate House, ANU, Australia l 2011 – 2013: General Secretary at the Undergraduate Student Association of Jilin University, China
+* 2022: Member of Graduate Residents Advisory Committee (GRAC), University and Graduate House, ANU, Australia
+* 2011 – 2013: General Secretary at the Undergraduate Student Association of Jilin University, China
 * 2011 – 2014: Administration Officer at College of Geoexploration Science and Technology of Jilin University, China
