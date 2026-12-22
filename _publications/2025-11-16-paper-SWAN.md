@@ -2,7 +2,7 @@
 title: "Insights into the Archean to Phanerozoic evolution of southwest Australia from seismic ambient noise tomography"
 collection: publications
 category: manuscripts
-permalink: /publication/2015-10-01-paper-title-number-3
+permalink: /publication/2025-11-16-paper-SWAN
 # excerpt: 'This paper is about the number 3. The number 4 is left for future work.'
 date: 2025-11-16
 venue: 'Journal of Geophysical Research: Solid Earth'
