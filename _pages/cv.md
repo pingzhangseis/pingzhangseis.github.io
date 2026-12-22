@@ -7,8 +7,6 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
-
 Education
 ======
 * Ph.D. 2023, Australia National University (ANU), Australia
@@ -17,11 +15,11 @@ Education
   * Thesis: Receiver Function Imaging and Joint Inversion Method: Theory and Application  
 * B.S. 2014, Jilin University, China
 
-Appointment
+Academic Employment
 ======
-* 2027 - present: Assistant Professor, Department of Earth Sciences, Durham University, UK
-* 2022 - 2026: Postdoctoral Research Fellow, Research School of Earth Sciences (RSES), Australian National University (ANU), Australia
-* May - Aug 2024: Visiting Research Fellow, Earthquake Research Institute (ERI), University of Tokyo, Japan
+* 2027 - present: Assistant Professor, [Department of Earth Sciences] (https://www.durham.ac.uk/departments/academic/earth-sciences/), Durham University, UK
+* 2022 - 2026: Postdoctoral Research Fellow, [Research School of Earth Sciences (RSES)](https://earthsciences.anu.edu.au), Australian National University (ANU), Australia
+* May - Aug 2024: Visiting Research Fellow, [Earthquake Research Institute (ERI)](https://www.eri.u-tokyo.ac.jp/en/), The University of Tokyo (Tokyo), Japan
   
 Invited talks & keynote speaker for conferences
 ======
