@@ -24,11 +24,11 @@ author_profile: true
 =====
 * **Zhang P.**, Miller, M.S., Magrini, F., Pickle, R., Yuan H.Y., Murdie, R.E., Gessner, K., & Quentin de Gromard R., (2025) [Insights into the Archean to Phanerozoic evolution of southwest Australia from seismic ambient noise tomography](/publication/2025-11-16-paper-SWAN). Journal of Geophysical Research: Solid Earth. 130, e2025JB031274, [https://doi.org/10.1029/2025JB031274](https://doi.org/10.1029/2025JB031274). 
 * Gauntlett M., Eakin, C.M., Bishoyi, N., **Zhang P.**, O’Donnell, J.P., Murdie, R., Miller, M.S., Pickle, R., & Ebrahimi, R. (2025) Seismic anisotropy analysis across Southwestern Australia reveals ENE-trending lithospheric architecture linked to Archean Yilgarn Craton formation. Geochemistry, Geophysics, Geosystems. 26, e2025GC012589, [https://doi.org/10.1029/2025GC012589](https://doi.org/10.1029/2025GC012589). 
-* **Zhang P.**, Kiwamu, N., Fang H.J.*, (2025) Reflective body waves extracted from one month of global microseisms illuminate the perturbed mantle transition zone beneath SW Japan. Geophysical Research Letters. 52(10), e2025GL116419. [https://doi.org/10.1029/2025GL116419](https://doi.org/10.1029/2025GL116419).
+* **Zhang P.**, Kiwamu, N., Fang H.J., (2025) Reflective body waves extracted from one month of global microseisms illuminate the perturbed mantle transition zone beneath SW Japan. Geophysical Research Letters. 52(10), e2025GL116419. [https://doi.org/10.1029/2025GL116419](https://doi.org/10.1029/2025GL116419).
 
 2024
 =====
-* Sudholz, Z.J. *, **Zhang, P.** (co-first and co-corresponding author), Eakin, C.M., Yaxley, G.M., Jaques, A.L., Frigo, C., Czarnota, K. (2024) Ancient craton-wide mid-lithosphere discontinuity controlled by pargasite channels. Geophysical Research Letters. 51(9), e2024GL108433. [https://doi.org/10.1029/2024GL108433](https://doi.org/10.1029/2024GL108433).
+* Sudholz, Z.J. , **Zhang, P. (co-first and co-corresponding author)**, Eakin, C.M., Yaxley, G.M., Jaques, A.L., Frigo, C., Czarnota, K. (2024) Ancient craton-wide mid-lithosphere discontinuity controlled by pargasite channels. Geophysical Research Letters. 51(9), e2024GL108433. [https://doi.org/10.1029/2024GL108433](https://doi.org/10.1029/2024GL108433).
 * **Zhang, P.**, Miller MS, Magrini F, Pickle R, Yuan H, (2024) 3D Vs model of the Earth’s crust in southwest Western Australia from ambient noise tomography, in South West Australia Network: passive seismic imaging and hazard analysis compiled by RE Murdie and MS Miller: Geological Survey of Western Australia, Report 255, p. 36-41. ISBN: 978-1-74168-048-5.
 
 2023
