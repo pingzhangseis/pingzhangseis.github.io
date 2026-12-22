@@ -19,7 +19,7 @@ Academic Employment
 ======
 * 2027 - present: Assistant Professor, [Department of Earth Sciences](https://www.durham.ac.uk/departments/academic/earth-sciences/), Durham University, UK
 * 2022 - 2026: Postdoctoral Research Fellow, [Research School of Earth Sciences (RSES)](https://earthsciences.anu.edu.au), Australian National University (ANU), Australia
-* May - Aug 2024: Visiting Research Fellow, [Earthquake Research Institute (ERI)](https://www.eri.u-tokyo.ac.jp/en/), The University of Tokyo (Tokyo), Japan
+* May - Aug 2024: Visiting Research Fellow, [Earthquake Research Institute (ERI)](https://www.eri.u-tokyo.ac.jp/en/), The University of Tokyo (UTokyo), Japan
   
 Invited talks & keynote speaker for conferences
 ======
