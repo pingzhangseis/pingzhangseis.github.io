@@ -1,13 +1,16 @@
 ---
-title: "Paper Title Number 5, with math $$E=mc^2$$"
+title: "Alaska_ANT_CrustVs_2026"
 collection: publications
 category: conferences
 permalink: /publication/2025-06-08-paper-title-number-5
-excerpt: 'This paper is about a famous math equation, $$E=mc^2$$'
-date: 2024-02-17
-venue: 'GitHub Journal of Bugs'
-paperurl: 'https://academicpages.github.io/files/paper3.pdf'
-citation: 'Your Name, You. (2024). &quot;Paper Title Number 3.&quot; <i>GitHub Journal of Bugs</i>. 1(3).'
+excerpt: 'This model is published along with Miller & Zhang et al. TSR (2026)'
+date: 2026-06-14
+venue: 'NSF NGF Seismology Data Products EMC (formerly known as IRIS EMC)'
+paperurl: 'https://doi.org/10.17611/dp/emc.2026.alaskaantcrustvs.1'
+citation: 'Miller and Zhang et al. TSR (2026)'
 ---
 
-Using [MathJax](https://www.mathjax.org/) in the description is supported - $$E=mc^2$$ - however, the use must be mindful that the default delimiters are `$$...$$` and `\\[...\\]` which differs from the `$...$` that is typically expected.
+[Alaska_ANT_CrustVs_2026](doi:10.17611/dp/emc.2026.alaskaantcrustvs.1) model is a 3-D shear wave velocity (Vs) model in the crust of south-central Alaska (longitude –151.3° to –142.55°; latitude: 61.5° to 64.8°) derived from seismic ambient noise tomography. We used 5864 Rayleigh wave phase velocity dispersions with periods from 3s to 36s to invert a 3-D Vs model up to 45 km in depth. The model is published along with [Miller and Zhang et al. TSR (2026)](https://doi.org/10.1785/0320250055).
+
+To cite the original work behind this Earth model:
+* Miller, M.S., Zhang P., Pickle R.C, Waldien, T.S., & Roeske, S.M., (2026) Razor sharp edge – the Yakutat slab dissecting south-central Alaska, The Seismic Record. 6(2), 230–238, (https://doi.org/10.1785/0320250055).
