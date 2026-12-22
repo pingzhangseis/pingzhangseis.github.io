@@ -3,7 +3,7 @@ title: "Alaska_ANT_CrustVs_2026"
 collection: publications
 category: conferences
 permalink: /publication/2026-06-14-model-Alaska
-excerpt: 'This model is published along with Miller & Zhang et al. TSR (2026)'
+excerpt: 'A 3-D shear wave velocity model of the crust beneath south-central Alaska, published along with Miller & Zhang et al. TSR (2026)'
 date: 2026-06-14
 venue: 'NSF NGF Seismology Data Products EMC (formerly IRIS EMC)'
 modelurl: 'https://doi.org/10.17611/dp/emc.2026.alaskaantcrustvs.1'
