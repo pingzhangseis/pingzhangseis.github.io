@@ -2,7 +2,7 @@
 title: "SWAustralia_ANT_CrustVs1.0"
 collection: publications
 category: conferences
-permalink: /publication/2024-02-17-paper-title-number-4
+permalink: /publication/2025-11-16-model-SWAN
 excerpt: 'A 3-D shear wave velocity model of the crust beneath southwest Australia, published along with Zhang et al. JGR: Solid Earth (2025)'
 date: 2025-11-16
 venue: 'NSF NGF Seismology Data Products EMC (formerly IRIS EMC)'
