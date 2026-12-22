@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2025-06-08-paper-title-number-5
 excerpt: 'This model is published along with Miller & Zhang et al. TSR (2026)'
 date: 2026-06-14
-venue: 'NSF NGF Seismology Data Products EMC (formerly known as IRIS EMC)'
+venue: 'NSF NGF Seismology Data Products EMC (formerly IRIS EMC)'
 modelurl: 'https://doi.org/10.17611/dp/emc.2026.alaskaantcrustvs.1'
 paperurl: 'https://doi.org/10.1785/0320250055'
 # citation: 'Miller and Zhang et al. TSR (2026)'
