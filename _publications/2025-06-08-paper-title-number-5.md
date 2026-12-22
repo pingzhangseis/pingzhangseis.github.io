@@ -1,7 +1,7 @@
 ---
 title: "Alaska_ANT_CrustVs_2026"
 collection: publications
-category: conferences
+category: models
 permalink: /publication/2025-06-08-paper-title-number-5
 excerpt: 'This model is published along with Miller & Zhang et al. TSR (2026)'
 date: 2026-06-14
