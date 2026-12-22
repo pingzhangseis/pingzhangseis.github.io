@@ -6,11 +6,11 @@ permalink: /publication/2025-06-08-paper-title-number-5
 excerpt: 'This model is published along with Miller & Zhang et al. TSR (2026)'
 date: 2026-06-14
 venue: 'NSF NGF Seismology Data Products EMC (formerly known as IRIS EMC)'
-paperurl: 'https://doi.org/10.17611/dp/emc.2026.alaskaantcrustvs.1'
+model url: 'https://doi.org/10.17611/dp/emc.2026.alaskaantcrustvs.1'
 citation: 'Miller and Zhang et al. TSR (2026)'
 ---
 
-[Alaska_ANT_CrustVs_2026](doi:10.17611/dp/emc.2026.alaskaantcrustvs.1) model is a 3-D shear wave velocity (Vs) model in the crust of south-central Alaska (longitude –151.3° to –142.55°; latitude: 61.5° to 64.8°) derived from seismic ambient noise tomography. We used 5864 Rayleigh wave phase velocity dispersions with periods from 3s to 36s to invert a 3-D Vs model up to 45 km in depth. The model is published along with [Miller and Zhang et al. TSR (2026)](https://doi.org/10.1785/0320250055).
+[Alaska_ANT_CrustVs_2026](https://doi.org/10.17611/dp/emc.2026.alaskaantcrustvs.1) model is a 3-D shear wave velocity (Vs) model in the crust of south-central Alaska (longitude –151.3° to –142.55°; latitude: 61.5° to 64.8°) derived from seismic ambient noise tomography. We used 5864 Rayleigh wave phase velocity dispersions with periods from 3s to 36s to invert a 3-D Vs model up to 45 km in depth. The model is published along with [Miller and Zhang et al. TSR (2026)](https://doi.org/10.1785/0320250055).
 
 To cite the original work behind this Earth model:
 * Miller, M.S., Zhang P., Pickle R.C, Waldien, T.S., & Roeske, S.M., (2026) Razor sharp edge – the Yakutat slab dissecting south-central Alaska, The Seismic Record. 6(2), 230–238, (https://doi.org/10.1785/0320250055).
