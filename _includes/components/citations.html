@@ -10,6 +10,9 @@ Recommended citation: {{ include.citation }}<br />
 {% if include.slidesurl %}
 {% capture block %}{{ block }}<a href="{{ include.slidesurl }}">Download Slides</a> | {% endcapture %}
 {% endif %}
+{% if include.modelurl %}
+{% capture block %}{{ block }}<a href="{{ include.modelurl }}">Download Model</a> | {% endcapture %}
+{% endif %}
 {% if include.bibtexurl %}
 {% capture block %}{{ block }}<a href="{{ include.bibtexurl }}">Download BibTeX</a> | {% endcapture %}
 {% endif %}
