@@ -69,6 +69,16 @@ Professional Service and leadership
   * 2018 - present: Reviewer for Geophysics Research Letter, Tectonics, Geology, Geophysics Journal International, Journal of Geophysical Research: Solid Earth, Earth and Planetary Science Letters, Precambrian Research, Physics of the Earth and Planetary Interiors and Journal of Volcanology and Geothermal Research journals
   * 2026: External examiner, master's research thesis, Victoria University of Wellington, New Zealand
   * 2022: Outstanding Student Poster Award (OSPA) judge for the AGU Fall Meeting
+* Academic membership
+  * Subduction Zone in four Dimensions ([SZ4D](https://www.sz4d.org))
+  * Study of the Earth's Deep Interior ([SEDI](https://sedigroup.org))
+  * Women in Earth and Environmental Sciences in Australiasia ([WOMEESA](https://www.womeesa.net))
+  * Earth Science Women's Network ([ESWN](https://eswnonline.org))
+  * American Geophysics Union (AGU)
+  * Seismological Society of America (SSA)
+  * Geoscience Society of New Zealand (GSNZ)
+  * Japan Geoscience Union (JpGU)
+  * Chinese Geoscience Union (CGU)
 
 Fellowships and Research Grants
 ======
@@ -92,3 +102,15 @@ Teaching
 * Supervisor for EMSC8030 Earth Science Research Project, Graduate course, Australian National University, Australia
 * Guest Lecturer for EMSC3002 Structure and Tectonic Evolution of the Australian Plate, 3rd-yr undergraduate course, Semester 2 in 2023, Australian National University, Australia
 * Guest Lecturer for EMSC6030 Structural Geology and Tectonics, 3rd-yr undergraduate course, Semester 2 in 2023, Australian National University, Australia
+
+Community Services and Outreach
+========
+* 2024 – 2026: Member of the Outreach Committee at RSES, ANU, Australia
+* 2023 – 2026: Active member of the Earth Career Researcher (ECR) Committee, RSES, ANU, Australia
+* 2018 – present: Active member of the Geophysics Area & RSES, initiated and led on events including 3-min research
+showcase, group lunch, plank competition, orchid walk, ECR award celebration, Canberra, Australia
+* 2022 – present: Early Career Academic Fellows (ECAFs) at University and Graduate House, ANU
+* 2022: Senior Resident/Residential Mentor at the Student Leadership Team (SLT), Graduate House (on campus residential
+community with 200+ postgraduate residents across 40 nations and ANU’s 7 colleges), ANU, Australia
+* 2022: Member of Graduate Residents Advisory Committee (GRAC), University and Graduate House, ANU, Australia l 2011 – 2013: General Secretary at the Undergraduate Student Association of Jilin University, China
+* 2011 – 2014: Administration Officer at College of Geoexploration Science and Technology of Jilin University, China
