@@ -71,26 +71,26 @@ author_profile: true
 
 * Feng J.K., Yao H.J., Poli P., Fang L.H., Wu Y., Zhang P., (2017). Depth variations of 410 km and 660 km discontinuities in Eastern North China Craton revealed by ambient noise interferometry. Geophysical Research Letters, 44(16), 8323-8335, doi: https://doi.org/10.1002/2017GL074263.
 
-# <!-- New style rendering if publication categories are defined -->
-# {% if site.publication_category %}
-#   {% for category in site.publication_category  %}
-#     {% assign title_shown = false %}
-#     {% for post in site.publications reversed %}
-#      {% if post.category != category[0] %}
-#        {% continue %}
-#      {% endif %}
-#      {% unless title_shown %}
-#        <h2>{{ category[1].title }}</h2><hr />
-#        {% assign title_shown = true %}
-#      {% endunless %}
-#      {% include archive-single.html %}
-#    {% endfor %}
-#  {% endfor %}
-#{% else %}
-#  {% for post in site.publications reversed %}
-#    {% include archive-single.html %}
-#  {% endfor %}
-#{% endif %}
+ <!-- New style rendering if publication categories are defined -->
+ {% if site.publication_category %}
+   {% for category in site.publication_category  %}
+     {% assign title_shown = false %}
+     {% for post in site.publications reversed %}
+      {% if post.category != category[0] %}
+        {% continue %}
+      {% endif %}
+      {% unless title_shown %}
+        <h2>{{ category[1].title }}</h2><hr />
+        {% assign title_shown = true %}
+      {% endunless %}
+      {% include archive-single.html %}
+    {% endfor %}
+  {% endfor %}
+{% else %}
+  {% for post in site.publications reversed %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}
 
 
 
