@@ -12,6 +12,9 @@ author_profile: true
 {% include base_path %}
 
 
+<h2>Journal Articles</h2>
+<hr />
+
 2026
 =====
 * Miller, M.S., Zhang, P., Pickle, R.C., Waldien, T.S., Roeske, S.M., (2026) Razor sharp edge - the Yakutat slab dissecting south-central Alaska.The Seismic Record. 6(2), 230–238, https://doi.org/10.1785/0320250055.
@@ -82,5 +85,3 @@ author_profile: true
 {% include archive-single.html %}
 {% endfor %}
 {% endif %}
-
-
