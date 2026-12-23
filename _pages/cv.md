@@ -7,6 +7,12 @@ redirect_from:
   - /resume
 ---
 
+Academic Employment
+======
+* 2027 - Present: Assistant Professor, [Department of Earth Sciences](https://www.durham.ac.uk/departments/academic/earth-sciences/), Durham University, UK
+* 2022 - 2026: Postdoctoral Research Fellow, Research School of Earth Sciences ([RSES](https://earthsciences.anu.edu.au)), Australian National University (ANU), Australia
+* May - Aug 2024: Visiting Research Fellow, Earthquake Research Institute ([ERI](https://www.eri.u-tokyo.ac.jp/en/)), The University of Tokyo (UTokyo), Japan
+
 Education
 ======
 * Ph.D. 2023, Australia National University (ANU), Australia
@@ -14,15 +20,11 @@ Education
 * M.S. 2017, University of Sciences and Technology of China (USTC), China
   * Thesis: Receiver Function Imaging and Joint Inversion Method: Theory and Application  
 * B.S. 2014, Jilin University, China
-
-Academic Employment
-======
-* 2027 - present: Assistant Professor, [Department of Earth Sciences](https://www.durham.ac.uk/departments/academic/earth-sciences/), Durham University, UK
-* 2022 - 2026: Postdoctoral Research Fellow, Research School of Earth Sciences ([RSES](https://earthsciences.anu.edu.au)), Australian National University (ANU), Australia
-* May - Aug 2024: Visiting Research Fellow, Earthquake Research Institute ([ERI](https://www.eri.u-tokyo.ac.jp/en/)), The University of Tokyo (UTokyo), Japan
   
-Invited talks & keynote speaker for conferences
+Invited Talks and Seminars
 ======
+Keynote and invited talks for conferences
+------
 * 12/2026: AGU Fall Meeting, San Francisco, U.S.
   * Title: New Insights into Archean Craton Formation, Reworking, and Stabilization from Seismic Imaging of the Yilgarn Craton Lithosphere with the WA Array. Invited talk.
 * 09/2024: The 5th Southeast Asia Conference on Geophysics. Indonesia.
@@ -31,9 +33,9 @@ Invited talks & keynote speaker for conferences
   * Title: Lithospheric structure of the Archean Yilgarn Craton: new insights from the Southwest Australian Seismic Network (SWAN). Invited talk.
 * 02/2021: Australian Earth Sciences Convention, Australia.
   * Title: Seismic Imaging of the Subducted Australian Continental Margin beneath Timor and Banda Arc Collision Zone. Keynote speaker.
-
+    
 Invited school seminars
-======
+-------
 * 2025: Strasbourg Earth & Environment Institute, ITES, University of Strasbourg, Strasbourg, France (travel funded)
 * 2024: Earthquake Research Institute, University of Tokyo, Tokyo, Japan
 * 2024: Earth-Life Science Institute (ELSI) based at the Tokyo Institute of Technology, Tokyo, Japan
@@ -44,7 +46,7 @@ Invited school seminars
 * 2023: College of Geo-exploration Science and Technology, Jilin University, Changchun, China (travel funded)
 * 2022: Research School of Earth Sciences, Australian National University, Australia
 
-Research visits
+Research Visits
 ======
 * 05/2024 - 08/2024: Earthquake Research Institute, University of Tokyo, Tokyo, Japan
 * 01/2021 - 06/2021: Sun Yat-sen University, Zhuhai, China
@@ -55,7 +57,7 @@ Research visits
 * 03/2016 - 07/2016: Institute of Geology and Geophysics, Chinese Academy of Science, Beijing, China
 * 09/2013: Kangwon National University, Gangwon, South Korea
   
-Professional Service and leadership
+Professional Service and Leadership
 ======
 * Organization of workshops/symposia/seminars
   * 2025-2026: Local organising committee for the 19th Symposium of Study of the Earth's Deep Interior (SEDI) 2026, Townsville, QLD, Australia.
