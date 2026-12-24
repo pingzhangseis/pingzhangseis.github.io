@@ -17,7 +17,7 @@ My research lies in observational and structural seismology, with a focus on unr
 
 I am dedicated to address outstanding tectonic questions in several regions globally where seismic instrumentation and structural models have been historically unavailable or extremely sparse. So far, I have worked with new observations in Indonesia, Timor-Leste, Australia, New Zealand, China, and Japan, spanning from continents and convergent plate boundaries. Crucially, I complement seismological observations with cross-disciplinary constraints, including geochemistry and petrology, structural geology, and geodynamics, to reconcile lithospheric structure, composition, deformation and dynamics, as well as their links to surface geology and tectonics. This results in a holistic understanding of complex tectonic systems across temporal and spatial scales, including arc-continent collision, subduction, magmatism and faulting, as well as ancient cratons.
 
-Read more about my research here, or read my papers [here](/publications/).
+Read more about my research here, or read my papers [here](/_publications/).
 
 Contact
 ------
