@@ -23,6 +23,7 @@ Education
   
 Invited Talks and Seminars
 ======
+
 Keynote and invited talks for conferences
 ------
 * 12/2026: AGU Fall Meeting, San Francisco, U.S.
@@ -99,7 +100,7 @@ Fellowships and Research Grants
 
 Teaching
 ======
-* Lecturer and Convenor for Maths in Geosciences, 1st-yr undergraduate course, Spring Semester in 2027, Wuhan University Durham University Joint Institute, Wuhan, China
+* Lecturer and Convenor for Maths in Geosciences, 1st-yr undergraduate course, Spring Semester in 2027, Wuhan University Durham University Joint Institute (WDJ), Wuhan, China
 * Lecturer for EMSC2022 Introduction to Global Geophysics, 2nd-yr undergraduate course, Semester 1 in 2023 and 2025, Australian National University, Australia
 * Supervisor for EMSC8030 Earth Science Research Project, Graduate course, Australian National University, Australia
 * Guest Lecturer for EMSC3002 Structure and Tectonic Evolution of the Australian Plate, 3rd-yr undergraduate course, Semester 2 in 2023, Australian National University, Australia
@@ -107,13 +108,11 @@ Teaching
 
 Community Services and Outreach
 ========
-* 2024 – 2026: Member of the Outreach Committee at RSES, ANU, Australia
-* 2023 – 2026: Active member of the Earth Career Researcher (ECR) Committee, RSES, ANU, Australia
-* 2018 – 2026: Active member of the Geophysics Area & RSES, initiated and led on events including 3-min research
-showcase, group lunch, plank competition, orchid walk, ECR award celebration, ANU, Australia
-* 2022 – 2026: Early Career Academic Fellows (ECAFs) at University and Graduate House, ANU
-* 2022: Senior Resident/Residential Mentor at the Student Leadership Team (SLT), Graduate House (on campus residential
-community with 200+ postgraduate residents across 40 nations and ANU’s 7 colleges), ANU, Australia
+* 2024 – 2026: Member of the Outreach Committee, RSES, ANU, Australia
+* 2023 – 2026: Member of the Earth Career Researcher (ECR) Committee, RSES, ANU, Australia
+* 2022 – 2026: Early Career Academic Fellows (ECAFs) at University and Graduate House, ANU, Australia 
+* 2022: Senior Resident/Residential Mentor at the Student Leadership Team (SLT), Graduate House, ANU, Australia
+  * GH is an on campus residential community with 200+ postgraduate residents across 40 nations and ANU’s 7 colleges    
 * 2022: Member of Graduate Residents Advisory Committee (GRAC), University and Graduate House, ANU, Australia
 * 2011 – 2013: General Secretary at the Undergraduate Student Association of Jilin University, China
 * 2011 – 2014: Administration Officer at College of Geoexploration Science and Technology of Jilin University, China
